@@ -1,0 +1,9 @@
+-r base.txt
+
+pytest>=8.3,<9
+pytest-django>=4.10,<5
+factory-boy>=3.3,<4
+freezegun>=1.5,<2
+responses>=0.25,<1
+ruff>=0.11
+coverage[toml]>=7.8
